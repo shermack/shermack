@@ -1,12 +1,12 @@
 <!--
   SHERMACK / KOOFIYADMADOW
   GitHub profile README — github.com/shermack
-  All images are externally hosted; no additional repository assets are required.
+  Paste-only edition: all graphics are externally hosted.
 -->
 
 <div align="center">
 
-  <img width="100%" alt="Shermack — KoofiyadMadow | Offensive Security" src="https://capsule-render.vercel.app/api?type=waving&color=0:08111F,50:123D65,100:00B8D4&height=190&section=header&text=KOOFIYADMADOW&fontSize=48&fontColor=E6F8FF&fontAlignY=42&desc=SHERMACK%20%2F%2F%20OFFENSIVE%20SECURITY&descAlignY=66&descSize=15&animation=fadeIn"/>
+  <img width="100%" alt="Shermack — KoofiyadMadow | Offensive Security" src="https://capsule-render.vercel.app/api?type=venom&color=0:08111F,50:123D65,100:00B8D4&height=220&section=header&text=KOOFIYADMADOW&fontSize=48&fontColor=E6F8FF&fontAlignY=42&desc=SHERMACK%20%2F%2F%20OFFENSIVE%20SECURITY&descAlignY=66&descSize=15&animation=fadeIn"/>
 
   <a href="https://github.com/shermack">
     <img alt="Welcome to my nerdy brain cell! My name is Shermack!" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2700&pause=900&color=42D9FF&center=true&vCenter=true&width=750&height=60&lines=Welcome+to+my+nerdy+brain+cell!;My+name+is+Shermack.;CyberSecurity+Expert;Offensive+Security+%7C+Penetration+Testing;Kali+Linux+is+my+home+base.;Think+like+an+adversary.+Build+like+a+defender."/>
@@ -18,7 +18,7 @@
   <a href="https://hackerdna.com/users/koofiyadmadow"><img alt="HackerDNA global top one percent" src="https://img.shields.io/badge/WORLDWIDE-TOP%201%25-00B8D4?style=for-the-badge&labelColor=08111F"/></a>
   <a href="https://www.kali.org/"><img alt="Kali Linux" src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white&labelColor=08111F"/></a>
 
-  **Cybersecurity Specialist · Offensive Penetration Testing · Security Research**
+  <b>CYBERSECURITY SPECIALIST · OFFENSIVE PENETRATION TESTING · SECURITY RESEARCH</b>
 
   🇰🇪 Kenya | East Africa | Building security through adversarial thinking
 
@@ -28,13 +28,24 @@
 
 ---
 
-## `01 / whoami`
+## 01 · Identity / `whoami`
+
+<p align="center"><img width="100%" alt="koofiyadmadow@kali:~$ whoami" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=1100&color=25C26E&center=true&vCenter=true&width=920&height=52&lines=koofiyadmadow%40kali%3A~%24+whoami%3Bidentity+%3A%3A+Shermack+%2F+KoofiyadMadow%3Bdiscipline+%3A%3A+Offensive+Security+%26+Penetration+Testing%3Bplatform+%3A%3A+Kali+Linux%3Bmindset+%3A%3A+Research.+Validate.+Document.+Improve."/></p>
+
+> **IDENTITY / SPECIALIZATION**
 
 I'm **Shermack**, also known as **KoofiyadMadow** in the cybersecurity community. I specialize in offensive security and ethical penetration testing, with Kali Linux at the core of my technical workflow.
 
+> **RESEARCH / ADVERSARIAL THINKING**
+
 My work focuses on identifying weaknesses across web applications, APIs, Linux environments, networks, cloud infrastructure and emerging AI systems. I approach security with a researcher's curiosity and an adversary's mindset: understand how a system works, investigate where its assumptions fail, validate vulnerabilities within authorized scope, and communicate what needs to be fixed.
 
+> **ENGINEERING / CONTINUOUS LEARNING**
+
 With a background in **computer science, backend engineering and AI/ML**, I bridge the gap between building software and understanding how to secure it. I'm continually sharpening my skills through hands-on security labs, capture-the-flag challenges and independent research.
+
+<details>
+<summary><b>⌘  View full terminal identity</b></summary>
 
 ```text
 ┌──(koofiyadmadow㉿kali)-[~]
@@ -48,9 +59,15 @@ With a background in **computer science, backend engineering and AI/ML**, I brid
     location      : Kenya, East Africa
 ```
 
+</details>
+
 > **I build, break, learn and rebuild.** Understanding how systems fail is how we make them stronger.
 
-## `02 / HackerDNA performance`
+---
+
+## 02 · Performance / `hackerdna`
+
+<p align="center"><img width="100%" alt="HACKERDNA // MASTER" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=1100&color=DBAF52&center=true&vCenter=true&width=920&height=52&lines=HACKERDNA+%2F%2F+MASTER%3B%231+Kenya+%7C+Global+Top+1%25%3B9%2C747+XP+%7C+31+Labs+%7C+129+Skills%3BRoad+to+Grandmaster+%2F%2F+74%25"/></p>
 
 <div align="center">
 
@@ -68,6 +85,8 @@ With a background in **computer science, backend engineering and AI/ML**, I brid
 
   <br/><br/>
 
+  **Master · #1 Kenya · Top 1% Worldwide**
+
   🏆 **Leading Kenya on HackerDNA — representing East Africa on the global cybersecurity stage.**
 
   **Road to Grandmaster**
@@ -82,9 +101,25 @@ With a background in **computer science, backend engineering and AI/ML**, I brid
 
 </div>
 
-**Unlocked achievements:** 🔥 Streak Starter · Streak Master · Streak Legend · 🧪 Lab Rat · Lab Expert · Lab Master · 🎓 Scholar
+**Unlocked achievements:**
 
-## `03 / security operating environment`
+<p align="center">
+  <img alt="STREAK: Starter" src="https://img.shields.io/badge/STREAK-Starter-DBAF52?style=flat-square&labelColor=08111F"/>
+  <img alt="STREAK: Master" src="https://img.shields.io/badge/STREAK-Master-DBAF52?style=flat-square&labelColor=08111F"/>
+  <img alt="STREAK: Legend" src="https://img.shields.io/badge/STREAK-Legend-DBAF52?style=flat-square&labelColor=08111F"/>
+  <img alt="LAB: Rat" src="https://img.shields.io/badge/LAB-Rat-25C26E?style=flat-square&labelColor=08111F"/>
+  <img alt="LAB: Expert" src="https://img.shields.io/badge/LAB-Expert-25C26E?style=flat-square&labelColor=08111F"/>
+  <img alt="LAB: Master" src="https://img.shields.io/badge/LAB-Master-25C26E?style=flat-square&labelColor=08111F"/>
+  <img alt="RANK: Scholar" src="https://img.shields.io/badge/RANK-Scholar-42D9FF?style=flat-square&labelColor=08111F"/>
+</p>
+
+<sub>Streak Starter · Streak Master · Streak Legend · Lab Rat · Lab Expert · Lab Master · Scholar</sub>
+
+---
+
+## 03 · Workstation / `kali linux`
+
+<p align="center"><img width="100%" alt="SYSTEM // KALI LINUX" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=1100&color=25C26E&center=true&vCenter=true&width=920&height=52&lines=SYSTEM+%2F%2F+KALI+LINUX%3BSHELL+%2F%2F+BASH%3BAUTOMATION+%2F%2F+PYTHON%3BVERSION+CONTROL+%2F%2F+GIT"/></p>
 
 <div align="center">
   <a href="https://www.kali.org/"><img height="72" alt="Kali Linux dragon logo" src="https://cdn.simpleicons.org/kalilinux/557C94"/></a>
@@ -96,9 +131,27 @@ With a background in **computer science, backend engineering and AI/ML**, I brid
 
 **Kali Linux is my primary security workstation.** I work in terminal-driven environments, combining Linux system knowledge, security tooling, scripting, debugging and reproducible lab workflows.
 
-`Linux internals` · `Shell environments` · `File permissions` · `SUID & capabilities` · `Sudo` · `SSH` · `System enumeration` · `Privilege escalation assessment`
+<p align="center">
+  <img alt="LINUX: Internals" src="https://img.shields.io/badge/LINUX-Internals-15344C?style=flat-square&labelColor=08111F"/>
+  <img alt="SHELL: Environments" src="https://img.shields.io/badge/SHELL-Environments-15344C?style=flat-square&labelColor=08111F"/>
+  <img alt="FILE: Permissions" src="https://img.shields.io/badge/FILE-Permissions-15344C?style=flat-square&labelColor=08111F"/>
+  <img alt="SUID: & capabilities" src="https://img.shields.io/badge/SUID-%26%20capabilities-15344C?style=flat-square&labelColor=08111F"/>
+  <img alt="SUDO: Security" src="https://img.shields.io/badge/SUDO-Security-15344C?style=flat-square&labelColor=08111F"/>
+  <img alt="SSH: Security" src="https://img.shields.io/badge/SSH-Security-15344C?style=flat-square&labelColor=08111F"/>
+  <img alt="SYSTEM: Enumeration" src="https://img.shields.io/badge/SYSTEM-Enumeration-15344C?style=flat-square&labelColor=08111F"/>
+  <img alt="PRIVILEGE: Escalation assessment" src="https://img.shields.io/badge/PRIVILEGE-Escalation%20assessment-15344C?style=flat-square&labelColor=08111F"/>
+</p>
 
-## `04 / offensive security toolkit`
+---
+
+## 04 · Arsenal / `toolkit`
+
+<p align="center">
+  <img alt="RECON: Nmap" src="https://img.shields.io/badge/RECON-Nmap-124968?style=flat-square&labelColor=08111F"/>
+  <img alt="WEB: ffuf" src="https://img.shields.io/badge/WEB-ffuf-124968?style=flat-square&labelColor=08111F"/>
+  <img alt="REVERSE: Ghidra" src="https://img.shields.io/badge/REVERSE-Ghidra-124968?style=flat-square&labelColor=08111F"/>
+  <img alt="AUDIT: John the Ripper" src="https://img.shields.io/badge/AUDIT-John%20the%20Ripper-124968?style=flat-square&labelColor=08111F"/>
+</p>
 
 <div align="center">
 
@@ -129,7 +182,11 @@ With a background in **computer science, backend engineering and AI/ML**, I brid
 - **Binary security:** pwntools, ropper, buffer-overflow research and ROP in lab environments.
 - **Credential security:** John the Ripper, zip2john, hash analysis and authorized password auditing.
 
-## `05 / security capabilities`
+---
+
+## 05 · Capabilities / `security domains`
+
+<p align="center"><img width="100%" alt="129 skills acquired // HackerDNA" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=1100&color=42D9FF&center=true&vCenter=true&width=920&height=52&lines=129+skills+acquired+%2F%2F+HackerDNA%3BWeb+%26+API+%E2%80%A2+Linux+%E2%80%A2+Network+%26+OSINT%3BReverse+Engineering+%E2%80%A2+Cloud+%E2%80%A2+AI+%26+MCP%3BIdentity+Security+%E2%80%A2+CTFs"/></p>
 
 My HackerDNA training covers the following technical domains. Expand each area to explore the skills behind it.
 
@@ -138,7 +195,13 @@ My HackerDNA training covers the following technical domains. Expand each area t
 
 <br/>
 
-Assessing how applications handle untrusted input, authorization decisions, session state and sensitive information.
+<p align="center">
+  <img alt="WEB: Applications" src="https://img.shields.io/badge/WEB-Applications-123D65?style=flat-square&labelColor=08111F"/>
+  <img alt="API: Security" src="https://img.shields.io/badge/API-Security-123D65?style=flat-square&labelColor=08111F"/>
+  <img alt="HTTP: Analysis" src="https://img.shields.io/badge/HTTP-Analysis-123D65?style=flat-square&labelColor=08111F"/>
+</p>
+
+> Assessing how applications handle untrusted input, authorization decisions, session state and sensitive information.
 
 - Web enumeration, directory fuzzing, HTTP headers and source-code analysis.
 - SQL injection, command injection, newline injection, file inclusion and path traversal.
@@ -154,7 +217,12 @@ Assessing how applications handle untrusted input, authorization decisions, sess
 
 <br/>
 
-Understanding Linux security boundaries and identifying configuration or permission weaknesses in controlled environments.
+<p align="center">
+  <img alt="OS: Linux" src="https://img.shields.io/badge/OS-Linux-123D65?style=flat-square&labelColor=08111F&logo=linux&logoColor=white"/>
+  <img alt="SHELL: Security" src="https://img.shields.io/badge/SHELL-Security-123D65?style=flat-square&labelColor=08111F&logo=gnubash&logoColor=white"/>
+</p>
+
+> Understanding Linux security boundaries and identifying configuration or permission weaknesses in controlled environments.
 
 - Linux enumeration, SSH security, file permissions, SUID, sudo and Linux capabilities.
 - Privilege escalation, Linux security, log injection and insecure default credentials.
@@ -167,7 +235,13 @@ Understanding Linux security boundaries and identifying configuration or permiss
 
 <br/>
 
-Studying compiled software, program behavior and memory-safety weaknesses using practical analysis tools.
+<p align="center">
+  <img alt="BINARY: ELF" src="https://img.shields.io/badge/BINARY-ELF-123D65?style=flat-square&labelColor=08111F"/>
+  <img alt="ARCH: ARM64" src="https://img.shields.io/badge/ARCH-ARM64-123D65?style=flat-square&labelColor=08111F&logo=arm&logoColor=white"/>
+  <img alt="DEBUG: GDB" src="https://img.shields.io/badge/DEBUG-GDB-123D65?style=flat-square&labelColor=08111F&logo=gnu&logoColor=white"/>
+</p>
+
+> Studying compiled software, program behavior and memory-safety weaknesses using practical analysis tools.
 
 - Static analysis, binary analysis, reverse engineering and ELF binaries.
 - ARM64 assembly, buffer overflows and return-oriented programming (ROP).
@@ -181,7 +255,12 @@ Studying compiled software, program behavior and memory-safety weaknesses using 
 
 <br/>
 
-Mapping an authorized attack surface and evaluating exposed services and publicly available information.
+<p align="center">
+  <img alt="RECON: Nmap" src="https://img.shields.io/badge/RECON-Nmap-123D65?style=flat-square&labelColor=08111F"/>
+  <img alt="INTEL: OSINT" src="https://img.shields.io/badge/INTEL-OSINT-123D65?style=flat-square&labelColor=08111F"/>
+</p>
+
+> Mapping an authorized attack surface and evaluating exposed services and publicly available information.
 
 - Network reconnaissance, Nmap, port scanning and service enumeration.
 - SSH, FTP, Telnet and IP-spoofing concepts.
@@ -195,7 +274,13 @@ Mapping an authorized attack surface and evaluating exposed services and publicl
 
 <br/>
 
-Examining cloud trust boundaries, identity controls and infrastructure exposure in sanctioned lab environments.
+<p align="center">
+  <img alt="CLOUD: AWS" src="https://img.shields.io/badge/CLOUD-AWS-123D65?style=flat-square&labelColor=08111F"/>
+  <img alt="IDENTITY: IAM" src="https://img.shields.io/badge/IDENTITY-IAM-123D65?style=flat-square&labelColor=08111F"/>
+  <img alt="METADATA: IMDS" src="https://img.shields.io/badge/METADATA-IMDS-123D65?style=flat-square&labelColor=08111F"/>
+</p>
+
+> Examining cloud trust boundaries, identity controls and infrastructure exposure in sanctioned lab environments.
 
 - Cloud penetration testing, AWS metadata services (IMDS and IMDSv2).
 - IAM credential exposure, SSRF-related cloud risks and API access control.
@@ -208,7 +293,13 @@ Examining cloud trust boundaries, identity controls and infrastructure exposure 
 
 <br/>
 
-Evaluating authentication mechanisms and identifying risks associated with weak credentials or flawed recovery flows.
+<p align="center">
+  <img alt="IDENTITY: Authentication" src="https://img.shields.io/badge/IDENTITY-Authentication-123D65?style=flat-square&labelColor=08111F"/>
+  <img alt="AUDIT: Credentials" src="https://img.shields.io/badge/AUDIT-Credentials-123D65?style=flat-square&labelColor=08111F"/>
+  <img alt="TOKEN: JWT" src="https://img.shields.io/badge/TOKEN-JWT-123D65?style=flat-square&labelColor=08111F&logo=jsonwebtokens&logoColor=white"/>
+</p>
+
+> Evaluating authentication mechanisms and identifying risks associated with weak credentials or flawed recovery flows.
 
 - Hash analysis, MD5, password reuse, brute-force risk and credential auditing.
 - Custom wordlists, wordlist generation and PRINCE mode in controlled assessments.
@@ -222,7 +313,13 @@ Evaluating authentication mechanisms and identifying risks associated with weak 
 
 <br/>
 
-Exploring the security boundaries of AI-enabled applications and the tools they connect to.
+<p align="center">
+  <img alt="AI: Agent Security" src="https://img.shields.io/badge/AI-Agent%20Security-123D65?style=flat-square&labelColor=08111F"/>
+  <img alt="MCP: Security" src="https://img.shields.io/badge/MCP-Security-123D65?style=flat-square&labelColor=08111F"/>
+  <img alt="RPC: JSON-RPC" src="https://img.shields.io/badge/RPC-JSON--RPC-123D65?style=flat-square&labelColor=08111F"/>
+</p>
+
+> Exploring the security boundaries of AI-enabled applications and the tools they connect to.
 
 - AI agent security, MCP (Model Context Protocol) security and JSON-RPC concepts.
 - Research into unsafe integrations, arbitrary file-write risk and agent-related vulnerability classes.
@@ -235,7 +332,12 @@ Exploring the security boundaries of AI-enabled applications and the tools they 
 
 <br/>
 
-Applying cybersecurity fundamentals through hands-on challenges, lab-based learning and technical investigation.
+<p align="center">
+  <img alt="CTF: Hands-on Labs" src="https://img.shields.io/badge/CTF-Hands--on%20Labs-123D65?style=flat-square&labelColor=08111F"/>
+  <img alt="RESEARCH: Vulnerability Analysis" src="https://img.shields.io/badge/RESEARCH-Vulnerability%20Analysis-123D65?style=flat-square&labelColor=08111F"/>
+</p>
+
+> Applying cybersecurity fundamentals through hands-on challenges, lab-based learning and technical investigation.
 
 - Capture the Flag (CTF), structured learning paths and challenge analysis.
 - Vulnerability research, source-code review, documentation and reproducible lab notes.
@@ -243,7 +345,9 @@ Applying cybersecurity fundamentals through hands-on challenges, lab-based learn
 
 </details>
 
-## `06 / engineering foundations`
+---
+
+## 06 · Engineering / `developer stack`
 
 <div align="center">
   <img alt="Programming and software engineering tools: Python, Bash, PHP, JavaScript, HTML, Git, MySQL, Django and GitHub" src="https://skillicons.dev/icons?i=py,bash,php,js,html,git,mysql,django,github&perline=9"/>
@@ -253,7 +357,14 @@ Applying cybersecurity fundamentals through hands-on challenges, lab-based learn
 
 My software engineering background helps me reason about application architecture, backend logic, data flows and security implementation—not just the tools used to test them. I'm also interested in AI/ML and how emerging intelligent systems can be designed more securely.
 
-## `07 / my approach to penetration testing`
+---
+
+## 07 · Assessment / `methodology`
+
+<p align="center"><img width="100%" alt="AUTHORIZED SCOPE" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=1100&color=25C26E&center=true&vCenter=true&width=920&height=52&lines=AUTHORIZED+SCOPE%3BRECON+%E2%86%92+ANALYSIS+%E2%86%92+VALIDATION%3BDOCUMENTATION+%E2%86%92+REMEDIATION+%E2%86%92+REASSESSMENT"/></p>
+
+<details>
+<summary><b>⌘  View assessment flow</b></summary>
 
 ```text
          AUTHORIZED SCOPE
@@ -268,12 +379,22 @@ My software engineering background helps me reason about application architectur
                          REASSESSMENT
 ```
 
+</details>
+
 - **Research:** Understand the technology, intended behavior and security boundaries.
 - **Validate:** Test findings in approved environments and distinguish real vulnerabilities from assumptions.
 - **Communicate:** Document impact, evidence and actionable recommendations.
 - **Improve:** Learn from every assessment and contribute to more resilient systems.
 
-## `08 / GitHub telemetry`
+---
+
+## 08 · Telemetry / `github activity`
+
+<p align="center">
+  <img alt="SOURCE: GitHub" src="https://img.shields.io/badge/SOURCE-GitHub-123D65?style=flat-square&labelColor=08111F&logo=github&logoColor=white"/>
+  <img alt="SIGNAL: Contributions" src="https://img.shields.io/badge/SIGNAL-Contributions-25C26E?style=flat-square&labelColor=08111F"/>
+  <img alt="SCOPE: Public Activity" src="https://img.shields.io/badge/SCOPE-Public%20Activity-123D65?style=flat-square&labelColor=08111F"/>
+</p>
 
 <div align="center">
 
@@ -286,7 +407,9 @@ My software engineering background helps me reason about application architectur
 
 </div>
 
-## `09 / establish a connection`
+---
+
+## 09 · Connection / `contact`
 
 I'm open to collaborations in ethical hacking, security research, CTFs, secure backend engineering and AI security.
 
@@ -300,7 +423,9 @@ I'm open to collaborations in ethical hacking, security research, CTFs, secure b
 
   <br/><br/>
 
-  **Think like an adversary. Build like a defender.**
+  <b>Think like an adversary. Build like a defender.</b>
+
+  <img alt="Think like an adversary. Build like a defender." src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1300&color=25C26E&center=true&vCenter=true&width=720&lines=Think+like+an+adversary.;Build+like+a+defender."/>
 
   <sub>All security research and testing is intended for authorized systems, controlled labs and responsible disclosure.</sub>
 
