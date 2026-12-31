@@ -1,76 +1,189 @@
-![](assets/Bottom_up.svg)
+<!--
+  SHERMACK / KOOFIYADMADOW
+  GitHub profile README — github.com/shermack
+  All images are externally hosted; no additional repository assets are required.
+--><div align="center">  <img width="100%" alt="Shermack — KoofiyadMadow | Offensive Security" src="https://capsule-render.vercel.app/api?type=waving&color=0:08111F,50:123D65,100:00B8D4&height=190&section=header&text=KOOFIYADMADOW&fontSize=48&fontColor=E6F8FF&fontAlignY=42&desc=SHERMACK%20%2F%2F%20OFFENSIVE%20SECURITY&descAlignY=66&descSize=15&animation=fadeIn"/>  <a href="https://github.com/shermack">
+    <img alt="Welcome to my nerdy brain cell! My name is Shermack!" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2700&pause=900&color=42D9FF&center=true&vCenter=true&width=750&height=60&lines=Welcome+to+my+nerdy+brain+cell!;My+name+is+Shermack.;Handle%3A+KoofiyadMadow;Offensive+Security+%7C+Penetration+Testing;Kali+Linux+is+my+home+base.;Think+like+an+adversary.+Build+like+a+defender."/>
+  </a>
+  <a href="https://hackerdna.com/rankings/kenya"><img alt="HackerDNA Kenya rank 1" src="https://img.shields.io/badge/KENYA-%231%20RANK-DBAF52?style=for-the-badge&labelColor=08111F"/></a>
+<a href="https://hackerdna.com/users/koofiyadmadow"><img alt="HackerDNA global top one percent" src="https://img.shields.io/badge/WORLDWIDE-TOP%201%25-00B8D4?style=for-the-badge&labelColor=08111F"/></a>
+<a href="https://www.kali.org/"><img alt="Kali Linux" src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white&labelColor=08111F"/></a>
 
-<!--   my-icons -->
-<p align="center">
-    <a href="https://github.com/BEPb/BEPb"><img src="https://img.shields.io/badge/status-updating-brightgreen.svg"></a>
-    <a href="https://github.com/python/cpython"><img src="https://img.shields.io/badge/Python-3.10-FF1493.svg"></a>
-    <a href="https://github.com/BEPb/BEPb/graphs/contributors"><img src="https://img.shields.io/github/contributors/BEPb/BEPb?color=blue"></a>
-    <a href="https://github.com/BEPb/BEPb/stargazers"><img src="https://img.shields.io/github/stars/BEPb/BEPb.svg?logo=github"></a>
-    <a href="https://github.com/BEPb/BEPb/network/members"><img src="https://img.shields.io/github/forks/BEPb/BEPb.svg?color=blue&logo=github"></a>
-    <img src="https://visitor-badge.laobi.icu/badge?page_id=BEPb.BEPb" alt="visitors"/>   
-</p>
+  Cybersecurity Specialist · Offensive Penetration Testing · Security Research
 
-<!--   my-header-img -->
-![](./src/header_.png)
-<a href="https://www.python.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" align="right" height="48" width="48" ></a>
+  🇰🇪 Kenya | East Africa | Building security through adversarial thinking
 
-<!-- Buy me a coffee button -->
-<p align="center">
-    <a href="https://shermack.github.io/" target="_blank">
-        <img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=flat&logo=coffee&logoColor=black" alt="Buy Me A Coffee" />
-    </a>
-</p>
+  HackerDNA · Kenya Leaderboard · Portfolio · Contact
+</div>01 / whoami
+I'm Shermack, also known as KoofiyadMadow in the cybersecurity community. I specialize in offensive security and ethical penetration testing, with Kali Linux at the core of my technical workflow.
 
-# 💫 About Me:
-![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Welcome+to+my+nerdy+brain+cell!;My+name+is+Shermack!;You+can+call+me+salat+^_^;)
+My work focuses on identifying weaknesses across web applications, APIs, Linux environments, networks, cloud infrastructure and emerging AI systems. I approach security with a researcher's curiosity and an adversary's mindset: understand how a system works, investigate where its assumptions fail, validate vulnerabilities within authorized scope, and communicate what needs to be fixed.
+
+With a background in computer science, backend engineering and AI/ML, I bridge the gap between building software and understanding how to secure it. I'm continually sharpening my skills through hands-on security labs, capture-the-flag challenges and independent research.
+┌──(koofiyadmadow㉿kali)-[~]
+└─$ whoami
+    identity      : Shermack / KoofiyadMadow
+    discipline    : Offensive Security & Penetration Testing
+    platform      : Kali Linux
+    specialization: Web, API, Linux, Network, Cloud & AI Security
+    mindset       : Research. Validate. Document. Improve.
+    ethics        : Authorization first. Responsible disclosure always.
+    location      : Kenya, East Africa
+I build, break, learn and rebuild. Understanding how systems fail is how we make them stronger.
+
+02 / HackerDNA performance
+<div align="center">  <a href="https://hackerdna.com/users/koofiyadmadow"><img alt="Rank: Master" src="https://img.shields.io/badge/RANK-MASTER-25C26E?style=for-the-badge&labelColor=08111F"/></a>
+<a href="https://hackerdna.com/rankings/kenya"><img alt="Kenya number one" src="https://img.shields.io/badge/LEADERBOARD-%231%20KENYA-DBAF52?style=for-the-badge&labelColor=08111F"/></a>
+<a href="https://hackerdna.com/users/koofiyadmadow"><img alt="Top 1 percent worldwide" src="https://img.shields.io/badge/GLOBAL-TOP%201%25-00B8D4?style=for-the-badge&labelColor=08111F"/></a>
+
+  <img alt="9747 XP" src="https://img.shields.io/badge/XP-9%2C747-25C26E?style=flat-square&labelColor=08111F"/>
+  <img alt="31 labs completed" src="https://img.shields.io/badge/LABS-31-42D9FF?style=flat-square&labelColor=08111F"/>
+  <img alt="129 skills acquired" src="https://img.shields.io/badge/SKILLS-129-42D9FF?style=flat-square&labelColor=08111F"/>
+  <img alt="10 chapters" src="https://img.shields.io/badge/CHAPTERS-10-42D9FF?style=flat-square&labelColor=08111F"/>
+  <img alt="39 best streak" src="https://img.shields.io/badge/BEST%20STREAK-39%20DAYS-DBAF52?style=flat-square&labelColor=08111F"/>  
 
 
-<h4 align="justify"> I am a self-taught programmer driven by a relentless passion for computer science, with a strong focus on machine learning and AI. My insatiable curiosity fuels my pursuit of knowledge, constantly pushing the boundaries of what is possible. Dedicated to harnessing the power of technology, I am committed to creating innovative solutions and unlocking the transformative potential of intelligent systems.
-   
-   
-   
-   "Caddaalad iyo nabad waa kuwa sharafta leh." (Peace and tranquility are attributes of honor.)<br><br>    🛣️I'm still on my roadmap to full-stack Dev<br><br>       🔍Conducting my own research on AI and Computer Vision<br><br>💡 Open to collaborating on projects and innovative ideas.<br><br>💻 Currently working on Private projects<br><br><br>
+  🏆 Leading Kenya on HackerDNA — representing East Africa on the global cybersecurity stage.
 
-<div style="background-color: #4CAF50; padding: 10px; display: flex; align-items: center;">
-    <img src="https://img.icons8.com/color/48/000000/whatsapp--v1.png" alt="WhatsApp Logo" style="margin-right: 10px;">
-    <span style="color: white; font-weight: bold;">Collaborations and Business WhatsApp: +254 798 244 407</span>
+  Road to Grandmaster
+
+  ███████████████░░░░░ 74% · 9,747 / 13,179 XP
+
+  <sub>Achievement snapshot: 1 January 2027. Live rankings and XP change over time.</sub>
+  
+
+
+  <a href="https://hackerdna.com/users/koofiyadmadow"><img alt="View my HackerDNA profile" src="https://img.shields.io/badge/VIEW%20HACKERDNA%20PROFILE-0E6653?style=for-the-badge"/></a>
 </div>
+Unlocked achievements: 🔥 Streak Starter · Streak Master · Streak Legend · 🧪 Lab Rat · Lab Expert · Lab Master · 🎓 Scholar
+03 / security operating environment
+<div align="center">
+  <a href="https://www.kali.org/"><img height="72" alt="Kali Linux dragon logo" src="https://cdn.simpleicons.org/kalilinux/557C94"/></a>
+  <a href="https://www.kernel.org/"><img height="62" alt="Linux" src="https://skillicons.dev/icons?i=linux"/></a>
+  <a href="https://www.gnu.org/software/bash/"><img height="62" alt="Bash" src="https://skillicons.dev/icons?i=bash"/></a>
+  <a href="https://www.python.org/"><img height="62" alt="Python" src="https://skillicons.dev/icons?i=py"/></a>
+  <a href="https://git-scm.com/"><img height="62" alt="Git" src="https://skillicons.dev/icons?i=git"/></a>
+</div>Kali Linux is my primary security workstation. I work in terminal-driven environments, combining Linux system knowledge, security tooling, scripting, debugging and reproducible lab workflows.
 
-<div style="background-color: #4CAF50; padding: 10px; display: flex; align-items: center;">
-    <img src="https://img.icons8.com/material-rounded/24/ffffff/email.png" alt="Email Icon" style="margin-right: 10px;">
-    <span style="color: white; font-weight: bold;">Email: shermacksalat@gmail.com</span>
-</div>
+Linux internals · Shell environments · File permissions · SUID & capabilities · Sudo · SSH · System enumeration · Privilege escalation assessment
+04 / offensive security toolkit
+<div align="center">  <a href="https://nmap.org/"><img height="65" alt="Nmap" src="https://raw.githubusercontent.com/l0gicx/kali-flat-icons/main/N/nmap.svg"/></a>
+ 
+<a href="https://github.com/ffuf/ffuf"><img height="65" alt="ffuf" src="https://raw.githubusercontent.com/l0gicx/kali-flat-icons/main/F/ffuf.svg"/></a>
+ 
+<a href="https://ghidra-sre.org/"><img height="65" alt="Ghidra" src="https://raw.githubusercontent.com/l0gicx/kali-flat-icons/main/G/ghidra.svg"/></a>
+ 
+<a href="https://www.openwall.com/john/"><img height="65" alt="John the Ripper" src="https://raw.githubusercontent.com/l0gicx/kali-flat-icons/main/J/john.svg"/></a>
 
-# 💻 Techstack:
-| Property                                        | Data                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-|-------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Language / IDE**                              | ![Python Badge](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=Python&logoColor=white) ![Pycharm Badge](https://img.shields.io/badge/-Pycharm-3776AB?style=flat&logo=Pycharm&logoColor=white) ![Python Badge](https://img.shields.io/badge/-Django-3776AB?style=flat&logo=Django&logoColor=white) ![JavaScript Badge](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=JavaScript&logoColor=black)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| **Domain Knowledge**                            | [![Machine Learning Badge](https://img.shields.io/badge/-Machine%20Learning-01D277?style=flat&logoColor=white)](https://github.com/BEPb/BEPb) [![Computer Science Development Badge](https://img.shields.io/badge/-Computer%20Science-FAB040?style=flat&logoColor=white)](https://github.com/search?q=user%3ABEPb&type=Repositories) [![Software Development Badge](https://img.shields.io/badge/-Software%20Development-FF6600?style=flat&logoColor=white)](https://github.com/search?q=user%3ABEPb&type=Repositories)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| **CI / CD**                                     | [![Markdown Badge](https://img.shields.io/badge/-Markdown-2088FF?style=flat&logo=Markdown&logoColor=white)](https://github.com/BEPb/BEPb) [![Github Badge](https://img.shields.io/badge/-Github%20-2088FF?style=flat&logo=Github&logoColor=white)](https://github.com/BEPb/BEPb) [![Github Actions Badge](https://img.shields.io/badge/-Git%20-2088FF?style=flat&logo=Git&logoColor=white)](https://github.com/BEPb/BEPb)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| **Databases**                                   | <img alt="MySQL" src="https://camo.githubusercontent.com/e863bc79abf7a53150665ce9eb1a93f4fb6183af46bc3fb345ee5562736eb23c/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4d7953514c2d2532333030662e7376673f6c6f676f3d6d7973716c266c6f676f436f6c6f723d7768697465" data-canonical-src="https://img.shields.io/badge/MySQL-%2300f.svg?logo=mysql&amp;logoColor=white" style="max-width:100%;"> ![SQL](https://img.shields.io/badge/-SQL-black?style=flat-square&logo=postgresql&logoColor=blue) ![MongoDB Badge](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=MongoDB&logoColor=white) ![Oracle Badge](https://img.shields.io/badge/-Oracle-F80000?style=flat&logo=Oracle&logoColor=white)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| **OS**                                          | ![Windows](https://img.shields.io/badge/-Windows-black?style=flat-square&logo=windows&logoColor=blue) ![Ubuntu](https://img.shields.io/badge/-Ubuntu-black?style=flat-square&logo=ubuntu) ![Android](https://img.shields.io/badge/-Android-3DDC84?style=flat&logo=Android&logoColor=white) ![Kali Linux](https://img.shields.io/badge/-Kali%20Linux-557C94?style=flat&logo=Kali%20Linux&logoColor=white)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-| **Tools & Platform**                            | ![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&color=525252) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=OpenCV&logoColor=white)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| **Machine Learning / Deep Learning frameworks** | ![Jupyter Notebook](http://img.shields.io/badge/-Jupyter%20Notebook-eee?style=flat-square&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA4AAAAQCAMAAAARSr4IAAACGVBMVEVhYmJdYWT/fBfzdyaqdlV2dnfcdC9udnz5dyKUaU3wdicCO2CzZzVdUkpOTk5MTk60ZzUAAP/XcC3fcivgciv/lArAajLqdSifYjrydyajnJjEjWifnp3FjGcAAACenp52dnd2dnd2dndhYmJhYmIxW3bzdybzdybzdybzdybzdyb/dxpydnl2dnd2dndhYmJgYmOda0r0dyXzdybzdybzdybudymQdmZldoJQYGmRaU7ydyfzdybzdybzdybzdybzdybzdybzdyb1dyX9dx/2dyXzdybzdybzdyb+eiPzdybzdybzdyb/ghz8eSQ3SFT/tABNTk5HTFBMTk5OTk5OTk5OTk5OTk5OTk5OTk5OTk5OTk5NTk5GTFBOTk5OTk5OTk5OTk5OTk5OTk5OTk5OTk5OTk5OTk5OTk5OTk5OTk5OTk5OTk5NTk5OTk5OTk5OTk5OTk5OTk5OTk5OTk5OTk5NTk5NTk5UUEx5WUMAOGRMTU9OTk5OTk5OTk5OTk5OTk5FTFAXQFvBajK8aTP2eCX0dyb0dyb0dybzdyb4eCXzdybzdybzdybzdybzdybzdybzdybzdybzdyb6dB3zdyXzdybzdybzdybzdybzdybzdybzdyaenp6cn6HKimD0dyXzdybzdybzdybzdybzdybzdyaenp6enp6dn6Dzdybzdyaenp6enp6enp6enp7zdyaenp7///9F1GYlAAAAsHRSTlMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADHCVho4Ax1RcnFOFz/ibFmwHXPc/thwKwkKJpfbqn1oaX+uighRdSIDAyV6TAQcAgIVHBMbKjIgEzBTHCsbLUBdQlhiTWBlR1xkaEVIR1tPbFEvF0pJNR9AFAQIMwgfKQUDBwgDBEsuMkcCLLSUKBsqT5iwNcX47N/g7cAxPmUqZq/OzaxiExPJYgQPCJjcP9lVnrgAAAClSURBVAjXVcyxSoIBAEXh+xkhEkFr6hD0AM5BkbQ3ODaEY4uDSENCS1BThI/h4v4TERG0NzZHvoAQ0SDV8FvkmS6cw5UgSTR5s83rlgUvWuA8l/Bs59eYbXhS28VdUt1H4dA9Eu1HexUdS3T/7Y81vXJ9rQicLcxoAK64hvd1fWwOeDgoy+JW3bCs56tOonnxd3ycGKt9nt7I91GShgn60yRJI/kBP8EfEEdOa6sAAAAASUVORK5CYII=&logoColor=F37626) ![Scikit-learn](http://img.shields.io/badge/-Scikit--Learn-eee?style=flat-square&logo=scikit-learn&logoColor=e26d00) ![PyTorch](http://img.shields.io/badge/-PyTorch-eee?style=flat-square&logo=pytorch&logoColor=EE4C2C) ![TensorFlow](http://img.shields.io/badge/-TensorFlow-eee?style=flat-square&logo=tensorflow&logoColor=FF6F00) |                                                                                                                                                                              
+  Nmap · ffuf · Ghidra · John the Ripper
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=shermack&theme=dark&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=shermack&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=shermack&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+  <a href="https://www.gnu.org/software/gdb/"><img alt="GDB" src="https://img.shields.io/badge/GDB-Debugging-15344C?style=for-the-badge&logo=gnu&logoColor=white"/></a>
+<a href="https://pwntools.com/"><img alt="Pwntools" src="https://img.shields.io/badge/Pwntools-Binary%20Research-15344C?style=for-the-badge&logo=python&logoColor=FFD343"/></a>
+<a href="https://github.com/sashs/Ropper"><img alt="Ropper" src="https://img.shields.io/badge/Ropper-ROP%20Analysis-15344C?style=for-the-badge"/></a>
+<a href="https://www.gnu.org/software/binutils/"><img alt="GNU objdump" src="https://img.shields.io/badge/objdump-Binary%20Inspection-15344C?style=for-the-badge&logo=gnu&logoColor=white"/></a>
+</div>- Network reconnaissance: Nmap, port scanning and service discovery.
+- Web assessment: ffuf, browser DevTools, HTTP inspection and application enumeration.
+- Reverse engineering: Ghidra, GDB, objdump, static binary analysis and ARM64 assembly.
+- Binary security: pwntools, ropper, buffer-overflow research and ROP in lab environments.
+- Credential security: John the Ripper, zip2john, hash analysis and authorized password auditing.
+05 / security capabilities
+My HackerDNA training covers the following technical domains. Expand each area to explore the skills behind it.
+<details open>
+<summary><b>🌐 Web Application & API Penetration Testing</b></summary>
+Assessing how applications handle untrusted input, authorization decisions, session state and sensitive information.
+- Web enumeration, directory fuzzing, HTTP headers and source-code analysis.
+- SQL injection, command injection, newline injection, file inclusion and path traversal.
+- IDOR, broken access control, mass assignment and authentication bypass testing.
+- API enumeration, API security, SSRF, information disclosure and token/JWT security.
+- Session tampering, cookie security, host-header injection, password-reset security and client-side security.
+- PHP, MySQL, Apache Tomcat, WordPress, headless CMS and review of insecure deployment patterns.
+</details><details>
+<summary><b>🐧 Linux System Security & Privilege Escalation</b></summary>
+Understanding Linux security boundaries and identifying configuration or permission weaknesses in controlled environments.
+- Linux enumeration, SSH security, file permissions, SUID, sudo and Linux capabilities.
+- Privilege escalation, Linux security, log injection and insecure default credentials.
+- Evaluation of remote-code-execution and web-shell risks in authorized labs.
+</details><details>
+<summary><b>⚙️ Reverse Engineering & Binary Exploitation</b></summary>
+Studying compiled software, program behavior and memory-safety weaknesses using practical analysis tools.
+- Static analysis, binary analysis, reverse engineering and ELF binaries.
+- ARM64 assembly, buffer overflows and return-oriented programming (ROP).
+- Ghidra, GDB, pwntools, ropper, objdump and crackme challenges.
+- Unsafe deserialization, including Python pickle, and analysis of software vulnerabilities.
+</details><details>
+<summary><b>🛰️ Network Reconnaissance & OSINT</b></summary>
+Mapping an authorized attack surface and evaluating exposed services and publicly available information.
+- Network reconnaissance, Nmap, port scanning and service enumeration.
+- SSH, FTP, Telnet and IP-spoofing concepts.
+- OSINT, search-engine research, information disclosure, source discovery and developer tools.
+- Email security and evaluation of account-recovery and security-question weaknesses.
+</details><details>
+<summary><b>☁️ Cloud & Infrastructure Security</b></summary>
+Examining cloud trust boundaries, identity controls and infrastructure exposure in sanctioned lab environments.
+- Cloud penetration testing, AWS metadata services (IMDS and IMDSv2).
+- IAM credential exposure, SSRF-related cloud risks and API access control.
+- Apache Tomcat deployment security, revision-history exposure and insecure configurations.
+</details><details>
+<summary><b>🔐 Authentication, Credentials & Identity Security</b></summary>
+Evaluating authentication mechanisms and identifying risks associated with weak credentials or flawed recovery flows.
+- Hash analysis, MD5, password reuse, brute-force risk and credential auditing.
+- Custom wordlists, wordlist generation and PRINCE mode in controlled assessments.
+- John the Ripper, zip2john, account recovery and account-takeover vulnerability analysis.
+- Tokens, JWTs, authentication, session integrity and password-reset poisoning.
+</details><details>
+<summary><b>🤖 AI & Model Context Protocol Security</b></summary>
+Exploring the security boundaries of AI-enabled applications and the tools they connect to.
+- AI agent security, MCP (Model Context Protocol) security and JSON-RPC concepts.
+- Research into unsafe integrations, arbitrary file-write risk and agent-related vulnerability classes.
+- CVE analysis, access-control weaknesses and trust-boundary assessment.
+</details><details>
+<summary><b>🚩 CTFs & Continuous Security Research</b></summary>
+Applying cybersecurity fundamentals through hands-on challenges, lab-based learning and technical investigation.
+- Capture the Flag (CTF), structured learning paths and challenge analysis.
+- Vulnerability research, source-code review, documentation and reproducible lab notes.
+- Continuous practice across web, system, binary, cloud and AI security.
+</details>06 / engineering foundations
+<div align="center">
+  <img alt="Programming and software engineering tools: Python, Bash, PHP, JavaScript, HTML, Git, MySQL, Django and GitHub" src="https://skillicons.dev/icons?i=py,bash,php,js,html,git,mysql,django,github&perline=9"/>
+  <br/>
+  <sub>Python · Bash · PHP · JavaScript · HTML · Git · MySQL · Django · GitHub</sub>
+</div>My software engineering background helps me reason about application architecture, backend logic, data flows and security implementation—not just the tools used to test them. I'm also interested in AI/ML and how emerging intelligent systems can be designed more securely.
+07 / my approach to penetration testing
+         AUTHORIZED SCOPE
+                │
+                ▼
+    RECON ──► ANALYSIS ──► VALIDATION
+                │              │
+                ▼              ▼
+         DOCUMENTATION ──► REMEDIATION
+                               │
+                               ▼
+                         REASSESSMENT
+- Research: Understand the technology, intended behavior and security boundaries.
+- Validate: Test findings in approved environments and distinguish real vulnerabilities from assumptions.
+- Communicate: Document impact, evidence and actionable recommendations.
+- Improve: Learn from every assessment and contribute to more resilient systems.
+08 / GitHub telemetry
+<div align="center">  <a href="https://github.com/shermack"><img width="49%" alt="Shermack's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=shermack&show_icons=true&hide_border=true&bg_color=08111F&title_color=42D9FF&icon_color=25C26E&text_color=E6F8FF&rank_icon=github"/></a>
+<a href="https://github.com/shermack"><img width="49%" alt="Shermack's top GitHub languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shermack&layout=compact&hide_border=true&bg_color=08111F&title_color=42D9FF&text_color=E6F8FF"/></a>
 
-<!--   profile-green-animate -->
-![](./profile-3d-contrib/profile-green-animate.svg)
+  <a href="https://github.com/shermack"><img width="98%" alt="Shermack's GitHub contribution streak" src="https://streak-stats.demolab.com?user=shermack&hide_border=true&background=08111F&ring=42D9FF&fire=DBAF52&currStreakLabel=42D9FF&sideLabels=E6F8FF&dates=93A8BD&currStreakNum=E6F8FF&sideNums=E6F8FF"/></a>
 
-<!--   grid-snake -->
-![](https://github.com/BEPb/BEPb/blob/output/github-contribution-grid-snake.svg)
- 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=shermack&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+  <a href="https://github.com/shermack"><img width="98%" alt="Shermack's GitHub activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=shermack&bg_color=08111F&color=42D9FF&line=25C26E&point=DBAF52&area=true&hide_border=true"/></a>
+</div>09 / establish a connection
+I'm open to collaborations in ethical hacking, security research, CTFs, secure backend engineering and AI security.
+<div align="center">
+  <a href="https://hackerdna.com/users/koofiyadmadow"><img alt="HackerDNA" src="https://img.shields.io/badge/HackerDNA-KoofiyadMadow-0E6653?style=for-the-badge"/></a>
+<a href="https://github.com/shermack"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-shermack-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://shermack.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Shermack-123D65?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
+<a href="mailto:shermacksalat@gmail.com"><img alt="Email Shermack" src="https://img.shields.io/badge/Email-Connect-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://x.com/prolific_ninja"><img alt="X profile" src="https://img.shields.io/badge/X-prolific__ninja-181717?style=for-the-badge&logo=x&logoColor=white"/></a>
+  
 
-## 🐦 Latest Tweet
-[![](https://gtce.itsvg.in/api?username=@ShermackS88770)](https://github.com/VishwaGauravIn/github-twitter-card-embed)
 
----
-[![](https://visitcount.itsvg.in/api?id=shermack&label=Profile%20Views&color=6&icon=0&pretty=false)](https://visitcount.itsvg.in)
+  Think like an adversary. Build like a defender.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+  <sub>All security research and testing is intended for authorized systems, controlled labs and responsible disclosure.</sub>
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:08111F,50:123D65,100:00B8D4&height=100&section=footer"/></div><!-- Tool icons: Kali Flat Icons (https://github.com/l0gicx/kali-flat-icons).
+     Brand icons: Simple Icons / Skill Icons / Shields.io.
+     Dynamic widgets are provided by their respective public services. -->
