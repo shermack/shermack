@@ -9,7 +9,7 @@
   <img width="100%" alt="Shermack — KoofiyadMadow | Offensive Security" src="https://capsule-render.vercel.app/api?type=waving&color=0:08111F,50:123D65,100:00B8D4&height=190&section=header&text=KOOFIYADMADOW&fontSize=48&fontColor=E6F8FF&fontAlignY=42&desc=SHERMACK%20%2F%2F%20OFFENSIVE%20SECURITY&descAlignY=66&descSize=15&animation=fadeIn"/>
 
   <a href="https://github.com/shermack">
-    <img alt="Welcome to my nerdy brain cell! My name is Shermack!" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2700&pause=900&color=42D9FF&center=true&vCenter=true&width=750&height=60&lines=Welcome+to+my+nerdy+brain+cell!;My+name+is+Shermack.;Handle%3A+KoofiyadMadow;Offensive+Security+%7C+Penetration+Testing;Kali+Linux+is+my+home+base.;Think+like+an+adversary.+Build+like+a+defender."/>
+    <img alt="Welcome to my nerdy brain cell! My name is Shermack!" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2700&pause=900&color=42D9FF&center=true&vCenter=true&width=750&height=60&lines=Welcome+to+my+nerdy+brain+cell!;My+name+is+Shermack.;CyberSecurity+Expert;Offensive+Security+%7C+Penetration+Testing;Kali+Linux+is+my+home+base.;Think+like+an+adversary.+Build+like+a+defender."/>
   </a>
 
   <br/>
